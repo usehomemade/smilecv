@@ -1,6 +1,6 @@
 # SmileCV facts
 
-- Tracker: unknown (no backlog folder, Linear reference or issue workflow in the repo).
+- Tracker: Backlog.md (`backlog/`, CLI `backlog`).
 - Release flow: main only. Work goes to `main` on `origin` (usehomemade/smilecv). The only workflow is self-hosted Renovate (`.github/workflows/renovate.yml`, config in `renovate.json`): every Monday one PR with all bumps, or on demand with `gh workflow run renovate.yml`; it needs the repo secrets `RENOVATE_TOKEN` and `HUGEICONS_TOKEN`. Deploys go through Coolify (deploy webhook via hooks.wust.co).
 - Product: SmileCV (smilecv.com), an open-source CV builder: edit the page by hand or ask the AI, then download a PDF that matches the editor. License: to be decided, all rights reserved.
 - Stack: TanStack Start (React 19, file routes, server functions), Vite 8, Tailwind CSS 4, shadcn/ui on Base UI, Hugeicons, dnd-kit, Better Auth (email and password, Google, guest accounts), Postgres with Drizzle, Vercel AI SDK with OpenAI, Paraglide JS 2 (20 locales), Playwright (headless Chromium) for PDF and PNG export, Biome via Ultracite, TypeScript strict.
