@@ -1,0 +1,20 @@
+{
+  "name": "smilecv",
+  "tracker": {
+    "type": "backlog",
+    "dir": "backlog"
+  },
+  "ticketPattern": "TASK-\\d+",
+  "releaseFlow": "main-only",
+  "branches": {
+    "production": "main"
+  },
+  "envs": {
+    "production": {
+      "url": "https://smilecv.com",
+      "coolifyApps": [
+        "a9irhv1dygu7ny4bw8rergu5"
+      ]
+    }
+  }
+}
