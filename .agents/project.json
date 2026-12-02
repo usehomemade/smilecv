@@ -16,5 +16,24 @@
         "a9irhv1dygu7ny4bw8rergu5"
       ]
     }
+  },
+  "verify": {
+    "base": "origin/main",
+    "rules": [
+      {
+        "name": "everything",
+        "paths": [
+          "**"
+        ],
+        "run": [
+          "pnpm check",
+          "pnpm build"
+        ]
+      }
+    ],
+    "full": [
+      "pnpm check",
+      "pnpm build"
+    ]
   }
 }
